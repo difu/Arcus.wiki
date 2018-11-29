@@ -1,5 +1,6 @@
 # Oracle Client
 `export ORACLE_HOME=/usr/lib/oracle/18.3/client64`
+
 `export LD_LIBRARY_PATH=$ORACLE_HOME/lib`
 
 # connect to DB:
